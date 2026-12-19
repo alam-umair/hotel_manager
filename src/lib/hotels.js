@@ -1,0 +1,78 @@
+export const hotels = [
+  {
+    id: '1',
+    name: 'The Audo',
+    location: 'Copenhagen, Denmark',
+    category: 'City',
+    rating: '4.96',
+    reviews: '328',
+    price: 248,
+    tag: 'DESIGN HOTEL',
+    image: 'https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1200&h=800&fit=crop',
+    description:
+      'A thoughtful design destination where Copenhagen creativity meets quiet Nordic comfort. Settle into beautifully considered rooms, then spend the day exploring the city just beyond the door.',
+    amenities: ['Free Wi-Fi', 'Restaurant', 'Breakfast', 'Fitness room', '24-hour front desk'],
+    rooms: [
+      { id: 'standard', name: 'Signature Room', price: 248, size: '28 m²', guests: 2 },
+      { id: 'suite', name: 'Audo Suite', price: 395, size: '46 m²', guests: 2 },
+      { id: 'penthouse', name: 'Residence Suite', price: 620, size: '72 m²', guests: 4 },
+    ],
+  },
+  {
+    id: '2',
+    name: 'Casa Cook Rhodes',
+    location: 'Kolymbia, Greece',
+    category: 'Beach',
+    rating: '4.91',
+    reviews: '512',
+    price: 319,
+    tag: 'GUEST FAVORITE',
+    image: 'https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&h=800&fit=crop',
+    description:
+      'An easygoing island hideaway made for long swims and slow afternoons. Natural textures, mountain views, and the bright Aegean are all part of the stay.',
+    amenities: ['Free Wi-Fi', 'Outdoor pool', 'Spa', 'Beach shuttle', 'Restaurant', 'Yoga classes'],
+    rooms: [
+      { id: 'boho', name: 'Boho Room', price: 319, size: '32 m²', guests: 2 },
+      { id: 'pool', name: 'Swim-up Room', price: 435, size: '38 m²', guests: 2 },
+      { id: 'villa', name: 'Private Pool Suite', price: 590, size: '58 m²', guests: 3 },
+    ],
+  },
+  {
+    id: '3',
+    name: 'The Hoxton, Amsterdam',
+    location: 'Amsterdam, Netherlands',
+    category: 'City',
+    rating: '4.88',
+    reviews: '241',
+    price: 186,
+    tag: 'GREAT VALUE',
+    image: 'https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1200&h=800&fit=crop',
+    description:
+      'A warm, lived-in base on the Herengracht, right in the middle of Amsterdam. Step outside for canal walks, independent shops, and the city’s best little cafés.',
+    amenities: ['Free Wi-Fi', 'Restaurant', 'Bar', 'Bike rental', 'Pet-friendly rooms'],
+    rooms: [
+      { id: 'cosy', name: 'Cosy Room', price: 186, size: '17 m²', guests: 2 },
+      { id: 'roomy', name: 'Roomy Room', price: 249, size: '25 m²', guests: 2 },
+      { id: 'biggy', name: 'Biggy Room', price: 335, size: '33 m²', guests: 3 },
+    ],
+  },
+  {
+    id: '4',
+    name: 'Forestis',
+    location: 'Dolomites, Italy',
+    category: 'Nature',
+    rating: '4.99',
+    reviews: '176',
+    price: 425,
+    tag: 'A LITTLE ESCAPE',
+    image: 'https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1200&h=800&fit=crop',
+    description:
+      'A mountain retreat surrounded by forest and open sky. Find a slower rhythm with panoramic Dolomite views, restorative spa rituals, and trails right outside.',
+    amenities: ['Free Wi-Fi', 'Mountain spa', 'Indoor pool', 'Sauna', 'Restaurant', 'Guided hikes'],
+    rooms: [
+      { id: 'nature', name: 'Nature Room', price: 425, size: '35 m²', guests: 2 },
+      { id: 'mountain', name: 'Mountain Suite', price: 585, size: '48 m²', guests: 2 },
+      { id: 'forest', name: 'Forest Suite', price: 760, size: '62 m²', guests: 3 },
+    ],
+  },
+];
